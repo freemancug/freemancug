@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+大学生github开启之旅
 <!--
 **freemancug/freemancug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
